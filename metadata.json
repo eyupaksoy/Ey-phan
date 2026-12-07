@@ -1,0 +1,6 @@
+{
+  "name": "Eyüphan Aksoy — Personal Space",
+  "description": "Eyüphan Aksoy kişisel web sitesi: Dijital kimlik, hakkımda, sosyal medya bağlantıları ve herkese açık hesap bilgileri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

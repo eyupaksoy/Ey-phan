@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eyüphan Aksoy — Personal Space | Digital Identity</title>
+    <meta
+      name="description"
+      content="Eyüphan Aksoy (Eyüp Aksoy) kişisel web sitesi ve dijital kimlik alanı. Hakkımda, sosyal medya profilleri, oyun ve kişisel hesap bağlantıları."
+    />
+    <meta name="author" content="Eyüphan Aksoy" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Eyüphan Aksoy — Personal Space | Digital Identity" />
+    <meta
+      property="og:description"
+      content="Eyüphan Aksoy kişisel web sitesi. Modern dijital kimlik, sosyal medya bağlantıları ve herkese açık profil bilgileri."
+    />
+    <meta property="og:site_name" content="Eyüphan Aksoy" />
+    <meta property="og:locale" content="tr_TR" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eyüphan Aksoy — Personal Space | Digital Identity" />
+    <meta
+      name="twitter:description"
+      content="Eyüphan Aksoy kişisel web sitesi. Dijital kimlik, sosyal medya profilleri ve kişisel bağlantılar."
+    />
+
+    <!-- Typography: Outfit (Display), Plus Jakarta Sans (Body), JetBrains Mono (Tabular Telemetry) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Eyüphan Aksoy",
+        "alternateName": "Eyüp Aksoy",
+        "description": "Personal Space & Digital Identity",
+        "sameAs": [
+          "https://www.tiktok.com/@eyphnksy",
+          "https://steamcommunity.com/profiles/76561199284836119",
+          "https://github.com/eyupaksoy"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ey-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#050507] dark:text-slate-100 antialiased selection:bg-violet-500/30 selection:text-sky-200 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
